@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Tested up to WordPress 7.2.
+
 ## [1.3.1] - 2026-11-17
 
 ### Security
